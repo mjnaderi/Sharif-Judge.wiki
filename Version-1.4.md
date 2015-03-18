@@ -1,6 +1,8 @@
 Sharif Judge
 ============
 
+edited.
+
 [Sharif Judge](https://github.com/mjnaderi/Sharif-Judge) is a free and open source online judge for C, C++, Java and Python programming courses.
 
 ![Dashboard](http://docs.sharifjudge.ir/_media/en:v1.4:dashboard.png)
